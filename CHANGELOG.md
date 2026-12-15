@@ -1,3 +1,10 @@
+# [7.4.0](https://github.com/informatievlaanderen/municipality-registry/compare/v7.3.6...v7.4.0) (2026-12-15)
+
+
+### Features
+
+* **oslo:** remove gewest filter from v3 ([f5108f8](https://github.com/informatievlaanderen/municipality-registry/commit/f5108f8e90dac5c5aa08403a5b1a37010638ee93))
+
 ## [7.3.6](https://github.com/informatievlaanderen/municipality-registry/compare/v7.3.5...v7.3.6) (2026-10-14)
 
 
