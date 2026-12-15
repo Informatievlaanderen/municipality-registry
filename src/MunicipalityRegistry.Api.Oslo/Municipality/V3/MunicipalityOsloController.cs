@@ -116,7 +116,7 @@ namespace MunicipalityRegistry.Api.Oslo.Municipality.V3
             Taal? taal,
             CancellationToken cancellationToken = default)
         {
-            var filtering = Request.ExtractFilteringRequest<MunicipalityListFilter>();
+            var filtering = Request.ExtractFilteringRequest<MunicipalityListV3Filter>().ToMunicipalityListFilter();
             var sorting = Request.ExtractSortingRequest();
             var pagination = Request.ExtractPaginationRequest();
 
@@ -172,7 +172,7 @@ namespace MunicipalityRegistry.Api.Oslo.Municipality.V3
             [FromServices] LegacyContext context,
             CancellationToken cancellationToken = default)
         {
-            var filtering = Request.ExtractFilteringRequest<MunicipalityListFilter>();
+            var filtering = Request.ExtractFilteringRequest<MunicipalityListV3Filter>().ToMunicipalityListFilter();
             var sorting = Request.ExtractSortingRequest();
             var pagination = new NoPaginationRequest();
 
